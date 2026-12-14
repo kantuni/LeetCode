@@ -250,5 +250,6 @@
 | 1971 | [Find if Path Exists in Graph](https://github.com/kantuni/LeetCode/tree/master/1971) |
 | 2215 | [Find the Difference of Two Arrays](https://github.com/kantuni/LeetCode/tree/master/2215) |
 | 2225 | [Find Players With Zero or One Losses](https://github.com/kantuni/LeetCode/tree/master/2225) |
+| 3286 | [Find a Safe Walk Through a Grid](https://github.com/kantuni/LeetCode/tree/master/3286) |
 
-Problems solved: **248**
+Problems solved: **249**
