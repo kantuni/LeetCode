@@ -232,6 +232,7 @@
 | 1207 | [Unique Number of Occurrences](https://github.com/kantuni/LeetCode/tree/master/1207) |
 | 1232 | [Check If It Is a Straight Line](https://github.com/kantuni/LeetCode/tree/master/1232) |
 | 1277 | [Count Square Submatrices with All Ones](https://github.com/kantuni/LeetCode/tree/master/1277) |
+| 1293 | [Shortest Path in a Grid with Obstacles Elimination](https://github.com/kantuni/LeetCode/tree/master/1293) |
 | 1295 | [Find Numbers with Even Number of Digits](https://github.com/kantuni/LeetCode/tree/master/1295) |
 | 1332 | [Remove Palindromic Subsequences](https://github.com/kantuni/LeetCode/tree/master/1332) |
 | 1386 | [Cinema Seat Allocation](https://github.com/kantuni/LeetCode/tree/master/1386) |
@@ -252,4 +253,4 @@
 | 2225 | [Find Players With Zero or One Losses](https://github.com/kantuni/LeetCode/tree/master/2225) |
 | 3286 | [Find a Safe Walk Through a Grid](https://github.com/kantuni/LeetCode/tree/master/3286) |
 
-Problems solved: **249**
+Problems solved: **250**
